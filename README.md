@@ -20,7 +20,7 @@ Replace this paragraph with a short description of your project: what it does, w
 - **JavaScript (ES6+)** – application logic
 - **Node.js & npm** – runtime and package management
 - Add your frameworks and libraries here (for example Express.js, React, MongoDB, Mongoose)
-#### 📁 Project Structure
+####  Project Structure
  
 ```
 project-name/
