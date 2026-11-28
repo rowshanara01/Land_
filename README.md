@@ -32,7 +32,7 @@ project-name/
  
 > Update this to match your real folders and files.
  
-## 🚀 Getting Started
+#### Getting Started
  
 ### Prerequisites
  
