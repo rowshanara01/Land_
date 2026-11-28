@@ -88,7 +88,7 @@ PORT=5000
  
 This project can be deployed for free on **Render**, **Railway** or similar platforms. Connect your GitHub repository, add your environment variables, and every push to the `main` branch will deploy automatically.
  
-#### Contributing
+#### Contributing ####
  
 Contributions, issues and feature requests are welcome.
  
