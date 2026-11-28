@@ -84,7 +84,7 @@ PORT=5000
 | `npm run dev` | Run with auto-reload (development) |
 | `npm test`    | Run the tests                      |
  
-## 🌐 Deployment
+#### 🌐 Deployment
  
 This project can be deployed for free on **Render**, **Railway** or similar platforms. Connect your GitHub repository, add your environment variables, and every push to the `main` branch will deploy automatically.
  
