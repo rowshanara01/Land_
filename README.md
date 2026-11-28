@@ -15,7 +15,7 @@ Replace this paragraph with a short description of your project: what it does, w
 - Clean, modular and reusable code
 - Simple setup with npm
 - Easy to configure and extend
-## 🛠️ Tech Stack
+#### Tech Stack
  
 - **JavaScript (ES6+)** – application logic
 - **Node.js & npm** – runtime and package management
