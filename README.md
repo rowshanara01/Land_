@@ -7,7 +7,7 @@ A project written entirely in modern **JavaScript**.
  
 ####  About
  
-Replace this paragraph with a short description of your project: what it does, who it is for, and the problem it solves.
+Replace this paragraph with a short description of your projects: what it does, who it is for, and the problem it solves.
  
 ####  Features
  
