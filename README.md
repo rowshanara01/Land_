@@ -9,7 +9,7 @@ A project written entirely in modern **JavaScript**.
  
 Replace this paragraph with a short description of your project: what it does, who it is for, and the problem it solves.
  
-## ✨ Features
+#### ✨ Features
  
 - Built entirely with JavaScript (ES6+)
 - Clean, modular and reusable code
